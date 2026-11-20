@@ -18,7 +18,7 @@ public class BacktestService
             rewardRiskRatio: 2.0m,
             maxPositionSizePercent: 0.10m,
             maxLeverage: 1.5m,
-            commissionsPercent: 0.8m,
+            commissionsPercent: 1.0m,
             taxRate: 0.26m
         );
     }
